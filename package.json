@@ -1,0 +1,41 @@
+{
+  "name": "clearcaption-hotels",
+  "version": "0.1.0",
+  "description": "Google Hotels prices from Node, Deno, Bun or edge for your dates: every booking site (Booking.com, Expedia, Agoda, official site), price calendar, reviews. Typed input. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "google-hotels",
+    "hotel-prices",
+    "hotels",
+    "rate-parity",
+    "price-comparison",
+    "travel",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Andrii2203/clearcaption-hotels-js.git"
+  },
+  "homepage": "https://apify.com/clearcaption/google-hotels-scraper",
+  "bin": {
+    "clearcaption-hotels": "cli.js"
+  },
+  "scripts": {
+    "test": "node tests/offline.test.js"
+  }
+}
